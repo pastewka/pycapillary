@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pycapillary"
+version = "0.1.0"
+description = "Dimensionally-reduced phase-field capillary solver"
+readme = "README.md"
+license = { file = "LICENSE.md" }
+authors = [
+    { name = "Lars Pastewka", email = "lars.pastewka@imtek.uni-freiburg.de" },
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "NuMPI",
+]
+
+[project.optional-dependencies]
+examples = ["matplotlib"]
+test = ["pytest"]
